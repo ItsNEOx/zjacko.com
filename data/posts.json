@@ -1,7 +1,7 @@
 {
   "ok": true,
   "source": "file",
-  "fetchedAt": "2026-11-14T21:10:39.476Z",
+  "fetchedAt": "2026-11-22T21:10:38.591Z",
   "author": {
     "name": "Zach Jacko",
     "picture": "assets/linkedin/avatar.jpg"
@@ -183,7 +183,7 @@
     },
     {
       "id": "urn:li:activity:7517663609628565504",
-      "text": "Switches and Routers. All alot of fun if you enjoy it. Packet Tracer because my playground during this time",
+      "text": "Switches and Routers. All alot of fun if you enjoy it. Packet Tracer became my playground during this time",
       "createdAtMs": 1792350675971,
       "createdAt": "2026-10-18T19:11:15.971Z",
       "visibility": "PUBLIC",
