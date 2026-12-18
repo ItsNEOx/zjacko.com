@@ -1,13 +1,22 @@
 {
   "ok": true,
   "source": "file",
-  "fetchedAt": "2026-12-06T22:26:59.120Z",
+  "fetchedAt": "2026-12-18T14:46:34.120Z",
   "author": {
     "name": "Zach Jacko",
     "picture": "assets/linkedin/avatar.jpg"
   },
-  "count": 20,
+  "count": 21,
   "posts": [
+    {
+      "id": "urn:li:activity:7539697720945664000",
+      "text": "I am proud to announce that I have been accepted for the ACO Security Operations Center Analyst Internship with the Carolina Cyber Network for this upcoming semester!",
+      "createdAtMs": 1797604017483,
+      "createdAt": "2026-12-18T14:26:57.483Z",
+      "visibility": "PUBLIC",
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:activity:7539697720945664000/",
+      "media": null
+    },
     {
       "id": "urn:li:activity:7535384476458270721",
       "text": "Friday's CyberSafe presentation was a success! We are thankful to every person who came and participated!\nThe CyberSafe internship with the Carolina Cyber Network was quite an experience. We didn't just grow further in Cybersecurity, but we learned how to perform as an organized team. Andru Barker, Cody Noah, and Stanton Moore, This would not have been possible without you guys. I am grateful to have been able to work with you this semester. It's sad it's already over, but this will stick with us for the rest of our lives.\n\nSomething that has been developing in the computer world is Quantum Computing. One of our attendees came to me with a question before the presentation started. \"Post-Quantum Cryptography\".\nThis alone is a fascinating topic, and a lot of people are scared because of it. This really got me thinking.\nQuantum computing is rising and fast, and yes, it will be able to crack some of our strongest encryption methods.\nHowever, something that isn't being acknowledged as much as it should be is that with the advancements of Quantum computing will also tie with the advancements of Cryptography. We are simply re-inventing the computer. New software, new coding and programming languages, new security threats and much more will be in result of this. All this is inevitable, but we have already seen the initial invention of the computer. We know it front and back, inside and out. Quantum Computing is just a rebirth of the computer. Stronger, faster. better, and more efficient. Because we already have seen so many prior issues and such with classical computing, we already know somewhat to expect with Quantum Computing. It's the same concept, it just uses different methods. As professionals in the field, we should study more of how Quantum computing works, and start thinking of how to approach these potential issues in advance. Don't wait until the last minute to start, start NOW! Don't do it for yourself, but for the people who dont know anything about computers. We all use them every day, but we have the knowledge and education specifically in this field. We should use this to ensure the safety and protection for the people who CAN'T.\nDon't be afraid to approach it, it is coming no matter what, but also, don't be afraid of it. We have seen this before, its essentially the same instrument, we have just put new strings on it.",
